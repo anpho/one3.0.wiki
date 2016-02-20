@@ -108,3 +108,14 @@
 
 >GET http://v3.wufazhuce.com:8000/api/movie/28/review/1/0? HTTP/1.1
 
+### 按月查看短篇
+
+>GET http://v3.wufazhuce.com:8000/api/essay/bymonth/2012-10-01%2000:00:00
+
+### 按月查看问答
+
+>GET http://v3.wufazhuce.com:8000/api/question/bymonth/2012-10-01%2000:00:00? HTTP/1.1
+
+### 按月查看连载
+
+>GET http://v3.wufazhuce.com:8000/api/serialcontent/bymonth/2016-01-01%2000:00:00? HTTP/1.1
